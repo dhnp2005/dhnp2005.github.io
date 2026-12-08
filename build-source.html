@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MKT Lab – Bộ công cụ marketing tiếng Việt</title>
+<meta name="claude:search" content="MKT Lab là bộ công cụ marketing tiếng Việt chạy ngay trên trình duyệt. Người dùng nhập số liệu để tính CTR, CPC, CPM, CPL, CPA, ROAS, ROI, tạo link UTM, soạn campaign brief và đọc các bài giải thích khái niệm. Giao diện đơn giản, sáng và tối theo thiết bị. Tương tự các máy tính marketing và UTM builder khác.">
+<meta name="description" content="Máy tính CTR, CPC, CPM, CPL, CPA, ROAS, ROI, UTM Builder, tạo Campaign Brief và kiến thức marketing bằng tiếng Việt. Miễn phí, không cần đăng ký.">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--tx:#14213d;--mut:#586177;--br:#dde2ec;--ac:#0f766e;--acx:#fff;--warn:#b45309;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1420;--card:#161e2e;--tx:#e8ecf5;--mut:#a0abc0;--br:#2a3550;--ac:#2dd4bf;--acx:#06201d;--warn:#fbbf24}}
+:root[data-theme="dark"]{--bg:#0e1420;--card:#161e2e;--tx:#e8ecf5;--mut:#a0abc0;--br:#2a3550;--ac:#2dd4bf;--acx:#06201d;--warn:#fbbf24}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}[hidden]{display:none!important}
+.w{max-width:960px;margin:0 auto;padding:0 16px}
+header{background:var(--card);border-bottom:1px solid var(--br)}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding-top:10px;padding-bottom:10px}
+.logo{font-weight:800;font-size:1.25rem;color:var(--tx);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{padding:6px 12px;border-radius:8px;color:var(--tx);text-decoration:none}
+nav a[aria-current=page]{background:var(--ac);color:var(--acx);font-weight:600}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--card);padding:8px;z-index:9}
+main{padding:24px 16px 48px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 8px}h1:focus{outline:none}
+h2,h3{margin:0 0 4px}
+.mut{color:var(--mut)}.warn{color:var(--warn);font-weight:600}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:16px}
+.two{display:grid;gap:0 12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:8px}
+.cols{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:16px}
+.cols>*,.grid>*,.two>*{min-width:0}
+.card,.res{background:var(--card);border:1px solid var(--br);border-radius:12px;padding:16px}
+.card a{text-decoration:none;color:inherit;display:block}
+.card h2,.card h3{color:var(--ac)}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,textarea{width:100%;padding:10px;border:1px solid var(--br);border-radius:8px;background:var(--card);color:var(--tx);font:inherit}
+textarea{min-height:72px;resize:vertical}
+button{font:inherit;font-weight:600;padding:9px 16px;border-radius:8px;border:1px solid var(--ac);background:var(--ac);color:var(--acx);cursor:pointer}
+button.alt{background:transparent;color:var(--ac)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.big{font-size:1.6rem;font-weight:800;margin:2px 0}
+.f{font-family:ui-monospace,Consolas,monospace;font-size:.85rem;color:var(--mut);margin:4px 0 0;overflow-wrap:anywhere}
+.art p,.art li{max-width:68ch}
+footer{border-top:1px solid var(--br);padding:20px 16px;color:var(--mut);font-size:.9rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua điều hướng</a>
+<header><div class="w top">
+<a class="logo" href="#trang-chu">MKT Lab</a>
+<nav aria-label="Điều hướng chính">
+<a href="#may-tinh">Máy tính</a><a href="#utm">UTM Builder</a><a href="#brief">Campaign Brief</a><a href="#kien-thuc">Kiến thức</a>
+</nav></div></header>
+
+<main id="main" class="w">
+<section id="v-trang-chu">
+<h1 tabindex="-1">Bộ công cụ marketing tiếng Việt</h1>
+<p class="mut">Tính chỉ số quảng cáo, tạo link UTM, soạn campaign brief. Miễn phí, không cần đăng ký, mọi thứ xử lý ngay trên trình duyệt của bạn.</p>
+<div class="grid">
+<div class="card"><a href="#may-tinh"><h2>Máy tính marketing</h2><p class="mut">CTR, CPC, CPM, CPL, CPA, ROAS, ROI kèm công thức rõ ràng.</p></a></div>
+<div class="card"><a href="#utm"><h2>UTM Builder</h2><p class="mut">Tạo link theo dõi chiến dịch đúng chuẩn.</p></a></div>
+<div class="card"><a href="#brief"><h2>Campaign Brief</h2><p class="mut">Điền form, nhận brief có cấu trúc để copy.</p></a></div>
+<div class="card"><a href="#kien-thuc"><h2>Kiến thức</h2><p class="mut">Giải thích khái niệm và công thức bằng ví dụ.</p></a></div>
+</div></section>
+
+<section id="v-may-tinh" hidden>
+<h1 tabindex="-1">Máy tính marketing</h1>
+<p class="mut">Nhập số liệu, kết quả cập nhật ngay. Có thể gõ <code>5.000.000</code> hoặc <code>1,5</code> theo cách quen thuộc ở Việt Nam. Chỉ cần nhập các ô liên quan đến chỉ số bạn muốn tính.</p>
+<div class="two" id="cin"></div>
+<div class="row"><button id="cex" type="button">Điền ví dụ</button><button id="cclr" type="button" class="alt">Xóa hết</button></div>
+<p class="mut">Nếu để trống “Tổng chi phí”, ROI sẽ dùng chi phí quảng cáo. ROAS chỉ xét chi phí quảng cáo, còn ROI cần tổng chi phí (giá vốn, vận hành…).</p>
+<div id="cres" class="grid" aria-live="polite"></div>
+</section>
+
+<section id="v-utm" hidden>
+<h1 tabindex="-1">UTM Builder</h1>
+<p class="mut">Tạo link có tham số UTM để theo dõi nguồn truy cập trong Google Analytics. Nên dùng chữ thường, không dấu; khoảng trắng sẽ tự đổi thành “_”.</p>
+<div class="cols"><div>
+<label for="u_url">URL đích (bắt buộc)</label><input id="u_url" type="url" placeholder="https://example.com/trang" autocomplete="off">
+<label for="u_source">utm_source (bắt buộc)</label><input id="u_source" placeholder="facebook">
+<label for="u_medium">utm_medium (bắt buộc)</label><input id="u_medium" placeholder="cpc">
+<label for="u_campaign">utm_campaign (bắt buộc)</label><input id="u_campaign" placeholder="sale_thang_12">
+<label for="u_term">utm_term</label><input id="u_term">
+<label for="u_content">utm_content</label><input id="u_content">
+<p class="mut">Gợi ý nhanh (source / medium):</p>
+<div class="row" id="upre"></div></div>
+<div><label for="uout">Link đã tạo</label><textarea id="uout" readonly rows="6"></textarea>
+<p id="uerr" class="warn" role="alert"></p>
+<div class="row"><button id="ucp" type="button">Sao chép link</button></div>
+<p id="ust" class="mut" role="status"></p></div></div>
+</section>
+
+<section id="v-brief" hidden>
+<h1 tabindex="-1">Campaign Brief</h1>
+<p class="mut">Điền thông tin, brief được tạo theo cấu trúc cố định (không dùng AI). Bản nháp tự lưu trong trình duyệt của bạn.</p>
+<div class="row"><button id="bex" type="button">Điền ví dụ</button><button id="bclr" type="button" class="alt">Xóa dữ liệu</button></div>
+<div class="cols"><div id="bform"></div>
+<div><label for="bout">Brief (Markdown)</label><textarea id="bout" readonly rows="22"></textarea>
+<div class="row"><button id="bcp" type="button">Sao chép brief</button></div><p id="bst" class="mut" role="status"></p></div></div>
+</section>
+
+<section id="v-kien-thuc" hidden>
+<h1 tabindex="-1">Kiến thức marketing</h1>
+<p class="mut">Các khái niệm nền tảng, giải thích ngắn gọn kèm ví dụ.</p>
+<div class="grid" id="alist"></div>
+</section>
+
+<section id="v-bai" class="art" hidden>
+<p><a href="#kien-thuc">← Tất cả bài viết</a></p>
+<h1 id="at" tabindex="-1"></h1><div id="ab"></div>
+<p><a id="atool" href="#may-tinh"></a></p>
+</section>
+</main>
+<footer><div class="w">MKT Lab dành cho sinh viên và người làm marketing. Số liệu bạn nhập chỉ được xử lý trên máy của bạn và không gửi đi đâu. Nội dung mang tính tham khảo, hãy đối chiếu với dữ liệu thực tế của chiến dịch.</div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const fmt=(n,d=2)=>new Intl.NumberFormat('vi-VN',{maximumFractionDigits:d}).format(n);
+const vnd=n=>fmt(n,0)+' ₫';
+function num(s){s=String(s||'').replace(/[₫đ\s]/gi,'');if(!s)return NaN;
+ if(s.includes('.')&&s.includes(','))s=s.replace(/\./g,'').replace(',','.');
+ else if(s.includes(','))s=s.replace(',','.');
+ else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');
+ return /^-?\d*\.?\d+$/.test(s)?parseFloat(s):NaN}
+function copy(el,st){el.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+ if(ok){st.textContent='Đã sao chép.';return}
+ if(navigator.clipboard)navigator.clipboard.writeText(el.value).then(()=>st.textContent='Đã sao chép.',()=>st.textContent='Hãy nhấn Ctrl+C để sao chép.');
+ else st.textContent='Hãy nhấn Ctrl+C để sao chép.'}
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* ---- Máy tính ---- */
+const L={cost:'chi phí quảng cáo (₫)',imp:'lượt hiển thị',clk:'lượt click',lead:'số lead',conv:'số chuyển đổi',rev:'doanh thu (₫)',tot:'tổng chi phí (₫)'};
+const M=[
+['CTR',['clk','imp'],'imp',v=>v.clk/v.imp*100,x=>fmt(x)+'%','Clicks ÷ Impressions × 100','Tỷ lệ người thấy quảng cáo và bấm vào.'],
+['CPC',['cost','clk'],'clk',v=>v.cost/v.clk,vnd,'Chi phí ÷ Clicks','Chi phí trung bình cho mỗi lượt click.'],
+['CPM',['cost','imp'],'imp',v=>v.cost/v.imp*1000,vnd,'Chi phí ÷ Impressions × 1.000','Chi phí cho 1.000 lượt hiển thị.'],
+['CPL',['cost','lead'],'lead',v=>v.cost/v.lead,vnd,'Chi phí ÷ Leads','Chi phí để có 1 khách hàng tiềm năng.'],
+['CPA',['cost','conv'],'conv',v=>v.cost/v.conv,vnd,'Chi phí ÷ Conversions','Chi phí cho mỗi chuyển đổi (đơn hàng, đăng ký…).'],
+['ROAS',['rev','cost'],'cost',v=>v.rev/v.cost,x=>fmt(x)+'x','Doanh thu ÷ Chi phí quảng cáo','Mỗi 1 đồng quảng cáo tạo ra bao nhiêu đồng doanh thu.'],
+['ROI',['rev','tot'],'tot',v=>(v.rev-v.tot)/v.tot*100,x=>fmt(x)+'%','(Doanh thu − Tổng chi phí) ÷ Tổng chi phí × 100','Lợi nhuận so với tổng chi phí đã bỏ ra.']];
+$('#cin').innerHTML=Object.keys(L).map(k=>`<div><label for="${k}">${L[k][0].toUpperCase()+L[k].slice(1)}</label><input id="${k}" inputmode="decimal" autocomplete="off"></div>`).join('');
+const S={CTR:v=>`${fmt(v.clk)} ÷ ${fmt(v.imp)} × 100`,CPC:v=>`${fmt(v.cost)} ÷ ${fmt(v.clk)}`,CPM:v=>`${fmt(v.cost)} ÷ ${fmt(v.imp)} × 1.000`,CPL:v=>`${fmt(v.cost)} ÷ ${fmt(v.lead)}`,CPA:v=>`${fmt(v.cost)} ÷ ${fmt(v.conv)}`,ROAS:v=>`${fmt(v.rev)} ÷ ${fmt(v.cost)}`,ROI:v=>`(${fmt(v.rev)} − ${fmt(v.tot)}) ÷ ${fmt(v.tot)} × 100`};
+function calc(){const v={};for(const k in L)v[k]=num($('#'+k).value);
+ if(isNaN(v.tot))v.tot=v.cost;
+ let h='';
+ if(Object.values(v).some(x=>x<0))h+='<p class="warn" style="grid-column:1/-1">Giá trị không được âm.</p>';
+ if(v.clk>v.imp)h+='<p class="warn" style="grid-column:1/-1">Lưu ý: số click lớn hơn số hiển thị, hãy kiểm tra lại dữ liệu.</p>';
+ for(const [k,req,den,fn,sh,f,d] of M){
+  const miss=req.filter(r=>isNaN(v[r]));let st='';
+  if(miss.length)st='Nhập '+miss.map(m=>L[m]).join(', ')+' để tính.';
+  else if(v[den]<=0)st='Cần '+L[den]+' lớn hơn 0.';
+  h+=`<article class="res"><h2>${k}</h2>${st?`<p class="mut">${st}</p>`:`<p class="big">${sh(fn(v))}</p>`}<p>${d}</p><p class="f">${f}</p>${st?'':`<p class="f">= ${S[k](v)}</p>`}</article>`}
+ $('#cres').innerHTML=h}
+$('#cin').addEventListener('input',calc);
+$('#cex').onclick=()=>{const e={cost:5000000,imp:200000,clk:3000,lead:150,conv:40,rev:20000000,tot:12000000};for(const k in e)$('#'+k).value=fmt(e[k],0);calc()};
+$('#cclr').onclick=()=>{for(const k in L)$('#'+k).value='';calc()};
+calc();
+
+/* ---- UTM ---- */
+const norm=s=>s.trim().toLowerCase().replace(/\s+/g,'_');
+function utm(){const e=$('#uerr'),o=$('#uout');e.textContent='';o.value='';$('#ust').textContent='';
+ const raw=$('#u_url').value.trim();if(!raw)return;
+ let u;try{u=new URL(raw)}catch(x){e.textContent='URL chưa hợp lệ. Hãy nhập đầy đủ, ví dụ https://example.com/trang.';return}
+ if(!/^https?:$/.test(u.protocol)){e.textContent='Chỉ hỗ trợ liên kết http:// hoặc https://.';return}
+ const miss=['source','medium','campaign'].filter(k=>!$('#u_'+k).value.trim());
+ if(miss.length){e.textContent='Cần nhập: '+miss.map(k=>'utm_'+k).join(', ')+'.';return}
+ for(const k of ['source','medium','campaign','term','content']){const x=norm($('#u_'+k).value);x?u.searchParams.set('utm_'+k,x):u.searchParams.delete('utm_'+k)}
+ o.value=u.toString()}
+['url','source','medium','campaign','term','content'].forEach(k=>$('#u_'+k).addEventListener('input',utm));
+$('#upre').innerHTML=[['facebook','cpc'],['facebook','paid_social'],['tiktok','paid_social'],['google','cpc'],['email','newsletter'],['zalo','social']].map(p=>`<button type="button" class="alt" data-s="${p[0]}" data-m="${p[1]}">${p[0]} / ${p[1]}</button>`).join('');
+$('#upre').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('#u_source').value=b.dataset.s;$('#u_medium').value=b.dataset.m;utm()};
+$('#ucp').onclick=()=>{if(!$('#uout').value){$('#ust').textContent='Chưa có link để sao chép.';return}copy($('#uout'),$('#ust'))};
+
+/* ---- Brief ---- */
+const B=[['name','Tên chiến dịch',0],['ctx','Bối cảnh & vấn đề cần giải quyết',1],['goal','Mục tiêu (cụ thể, đo lường được, có thời hạn)',1],['aud','Đối tượng mục tiêu',1],['ins','Insight khách hàng',1],['msg','Thông điệp chính',1],['ch','Kênh triển khai',1],['bud','Ngân sách',0],['kpi','KPI',1],['time','Thời gian triển khai',0],['risk','Rủi ro & phương án dự phòng',1]];
+$('#bform').innerHTML=B.map(([k,l,t])=>`<label for="b_${k}">${l}</label>`+(t?`<textarea id="b_${k}"></textarea>`:`<input id="b_${k}">`)).join('');
+function brief(save=true){const d={};let o='';
+ for(const [k,l] of B){d[k]=$('#b_'+k).value.trim()}
+ o='# Campaign Brief: '+(d.name||'(chưa đặt tên)')+'\n';
+ for(const [k,l] of B.slice(1))o+='\n## '+l+'\n'+(d[k]||'_(chưa điền)_')+'\n';
+ $('#bout').value=o;if(save)store.set('mktlab-brief',d)}
+$('#bform').addEventListener('input',()=>brief());
+const sv=store.get('mktlab-brief');if(sv)for(const k in sv){const el=$('#b_'+k);if(el)el.value=sv[k]}
+brief(false);
+$('#bex').onclick=()=>{const e={name:'Sale 12.12 cho shop mỹ phẩm',ctx:'Doanh số tháng 11 giảm 15% so với tháng 10, cần kéo khách cũ quay lại.',goal:'Đạt 300 đơn hàng trong 7 ngày (12–18/12).',aud:'Nữ 20–30 tuổi, TP.HCM và Hà Nội, từng mua hàng trong 6 tháng.',ins:'Khách chờ đợt sale lớn cuối năm mới mua sản phẩm giá cao.',msg:'Giảm đến 50%, quà tặng cho 100 đơn đầu tiên.',ch:'Facebook Ads, TikTok, Zalo OA, email.',bud:'30.000.000 ₫',kpi:'ROAS ≥ 4, CPA ≤ 100.000 ₫, CTR ≥ 1,5%.',time:'05/12–18/12',risk:'Hết hàng sản phẩm hot: chuẩn bị tồn kho và sản phẩm thay thế.'};for(const k in e)$('#b_'+k).value=e[k];brief()};
+$('#bclr').onclick=()=>{B.forEach(([k])=>$('#b_'+k).value='');brief();$('#bst').textContent='Đã xóa dữ liệu.'};
+$('#bcp').onclick=()=>copy($('#bout'),$('#bst'));
+
+/* ---- Kiến thức ---- */
+const A={
+ctr:['CTR là gì và cách tính','CTR (Click-Through Rate) cho biết bao nhiêu phần trăm lượt hiển thị dẫn đến một lượt click.','<p>CTR (Click-Through Rate) là tỷ lệ người bấm vào quảng cáo trên tổng số lượt hiển thị.</p><p><strong>Công thức:</strong> CTR = Clicks ÷ Impressions × 100%.</p><p><strong>Ví dụ:</strong> 200.000 lượt hiển thị và 3.000 click cho CTR = 1,5%.</p><p>CTR cao thường cho thấy nội dung hấp dẫn với đúng đối tượng, nhưng cần xem cùng tỷ lệ chuyển đổi. Mức “tốt” khác nhau theo ngành, kênh và định dạng, nên hãy so sánh với các chiến dịch trước của chính bạn.</p>','#may-tinh','Mở máy tính CTR'],
+cost:['CPC, CPM, CPL, CPA khác nhau thế nào','Bốn chỉ số chi phí phổ biến, mỗi chỉ số trả lời một câu hỏi khác nhau.','<ul><li><strong>CPC</strong> = Chi phí ÷ Clicks: giá mỗi lượt click.</li><li><strong>CPM</strong> = Chi phí ÷ Impressions × 1.000: giá cho 1.000 lượt hiển thị.</li><li><strong>CPL</strong> = Chi phí ÷ Leads: giá mỗi khách tiềm năng.</li><li><strong>CPA</strong> = Chi phí ÷ Conversions: giá mỗi chuyển đổi.</li></ul><p><strong>Ví dụ:</strong> chi 5.000.000 ₫, có 3.000 click, 150 lead, 40 đơn thì CPC ≈ 1.667 ₫, CPL ≈ 33.333 ₫, CPA = 125.000 ₫.</p><p>Chọn chỉ số theo mục tiêu: nhận diện thương hiệu nhìn CPM, lấy khách tiềm năng nhìn CPL, bán hàng nhìn CPA.</p>','#may-tinh','Mở máy tính'],
+roas:['ROAS và ROI: đừng nhầm lẫn','Hai chỉ số đều đo hiệu quả nhưng tính trên chi phí khác nhau.','<p><strong>ROAS</strong> = Doanh thu ÷ Chi phí quảng cáo. <strong>ROI</strong> = (Doanh thu − Tổng chi phí) ÷ Tổng chi phí × 100%.</p><p><strong>Ví dụ:</strong> doanh thu 20.000.000 ₫, chi phí quảng cáo 5.000.000 ₫ cho ROAS = 4x. Nhưng nếu tổng chi phí gồm giá vốn và vận hành là 12.000.000 ₫ thì ROI = (20 − 12) ÷ 12 ≈ 66,7%.</p><p>ROAS cao chưa chắc có lãi, vì chưa tính các chi phí ngoài quảng cáo.</p>','#may-tinh','Tính ROAS và ROI'],
+utm:['UTM là gì và cách đặt tên chuẩn','UTM là các tham số gắn vào URL để biết lượt truy cập đến từ đâu.','<p>Năm tham số: <code>utm_source</code> (nguồn), <code>utm_medium</code> (loại kênh), <code>utm_campaign</code> (chiến dịch), <code>utm_term</code> (từ khóa) và <code>utm_content</code> (biến thể nội dung).</p><p><strong>Quy tắc nên theo:</strong> dùng chữ thường, không dấu, nối bằng “_”, thống nhất cách đặt tên trong cả nhóm. Facebook và facebook sẽ bị Google Analytics tách thành hai nguồn khác nhau.</p><p><strong>Ví dụ:</strong> <code>?utm_source=facebook&amp;utm_medium=cpc&amp;utm_campaign=sale_12_12</code></p>','#utm','Mở UTM Builder'],
+brief:['Campaign brief gồm những gì','Brief tốt giúp cả nhóm hiểu cùng một mục tiêu trước khi chạy.','<p>Một brief thường gồm: bối cảnh, mục tiêu, đối tượng, insight, thông điệp, kênh, ngân sách, KPI, thời gian và rủi ro.</p><p><strong>Mục tiêu SMART:</strong> cụ thể, đo lường được, khả thi, liên quan và có thời hạn. Ví dụ: “Đạt 300 đơn hàng trong 7 ngày” tốt hơn “tăng doanh số”.</p><p>Hãy viết ngắn gọn và gắn mỗi KPI với một con số cụ thể.</p>','#brief','Tạo campaign brief']};
+$('#alist').innerHTML=Object.entries(A).map(([k,a])=>`<div class="card"><a href="#bai-${k}"><h2>${a[0]}</h2><p class="mut">${a[1]}</p></a></div>`).join('');
+
+/* ---- Router ---- */
+const T={'trang-chu':'Trang chủ','may-tinh':'Máy tính marketing','utm':'UTM Builder','brief':'Campaign Brief','kien-thuc':'Kiến thức marketing'};
+function route(){let h=location.hash.slice(1)||'trang-chu',id=h,t;
+ if(h.startsWith('bai-')&&A[h.slice(4)]){const a=A[h.slice(4)];id='bai';t=a[0];$('#at').textContent=a[0];$('#ab').innerHTML=a[2];$('#atool').href=a[3];$('#atool').textContent=a[4]+' →'}
+ else if(!T[h]){id=h='trang-chu'}
+ if(!t)t=T[h];
+ document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!=='v-'+id);
+ document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+(id==='bai'?'kien-thuc':h)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title=t+' – MKT Lab';
+ const hd=$('#v-'+id+' h1');hd.focus({preventScroll:true});window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>

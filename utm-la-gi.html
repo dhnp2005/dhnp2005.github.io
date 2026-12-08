@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UTM là gì? Cách đặt tên tham số UTM chuẩn cho chiến dịch | MKT Lab</title>
+<meta name="description" content="Hướng dẫn UTM: các tham số utm_source, utm_medium, utm_campaign, quy tắc đặt tên nhất quán, lỗi phổ biến và cách kiểm tra theo tài liệu của Google Analytics.">
+<link rel="canonical" href="https://dhnp2005.github.io/kien-thuc/utm-la-gi.html"><meta property="og:url" content="https://dhnp2005.github.io/kien-thuc/utm-la-gi.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="vi_VN"><meta property="og:site_name" content="MKT Lab"><meta property="og:title" content="UTM là gì? Cách đặt tên tham số UTM chuẩn cho chiến dịch | MKT Lab"><meta property="og:description" content="Hướng dẫn UTM: các tham số utm_source, utm_medium, utm_campaign, quy tắc đặt tên nhất quán, lỗi phổ biến và cách kiểm tra theo tài liệu của Google Analytics."><meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://dhnp2005.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Kiến thức", "item": "https://dhnp2005.github.io/kien-thuc.html"}, {"@type": "ListItem", "position": 3, "name": "UTM là gì? Cách đặt tên tham số UTM chuẩn cho chiến dịch", "item": "https://dhnp2005.github.io/kien-thuc/utm-la-gi.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "UTM là gì? Cách đặt tên tham số UTM chuẩn cho chiến dịch", "description": "Hướng dẫn UTM: các tham số utm_source, utm_medium, utm_campaign, quy tắc đặt tên nhất quán, lỗi phổ biến và cách kiểm tra theo tài liệu của Google Analytics.", "inLanguage": "vi", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "MKT Lab"}, "mainEntityOfPage": "https://dhnp2005.github.io/kien-thuc/utm-la-gi.html"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua điều hướng</a>
+<header><div class="w top"><a class="logo" href="../index.html">MKT Lab</a><nav aria-label="Điều hướng chính"><a href="../cong-cu/may-tinh-marketing.html">Máy tính</a><a href="../cong-cu/utm-builder.html">UTM Builder</a><a href="../cong-cu/tao-campaign-brief.html">Campaign Brief</a><a href="../kien-thuc.html" aria-current="page">Kiến thức</a></nav></div></header>
+<main id="main" class="w">
+<nav class="bc" aria-label="Breadcrumb"><a href="../index.html">Trang chủ</a> › <a href="../kien-thuc.html">Kiến thức</a> › <span aria-current="page">UTM là gì? Cách đặt tên tham số UTM chuẩn cho chiến dịch</span></nav>
+<article class="art"><h1>UTM là gì? Cách đặt tên tham số UTM chuẩn cho chiến dịch</h1><p class="mut">Cập nhật: 2026-12-08</p><p>UTM là các tham số gắn vào cuối URL để Google Analytics biết lượt truy cập đến từ đâu. Theo tài liệu của Google Analytics, khi người dùng bấm vào link có tham số này, giá trị được gửi về và hiển thị trong báo cáo thu hút lưu lượng truy cập (Traffic acquisition).</p>
+<h2>Các tham số chính</h2>
+<ul><li><code>utm_source</code>: nguồn giới thiệu, ví dụ google, newsletter.</li><li><code>utm_medium</code>: loại kênh, ví dụ cpc, email, paid_social.</li><li><code>utm_campaign</code>: tên chiến dịch, ví dụ spring_sale.</li><li><code>utm_term</code>: từ khóa trả phí; <code>utm_content</code>: phân biệt biến thể nội dung hoặc vị trí link.</li></ul>
+<p>Google khuyến nghị luôn dùng ít nhất <code>utm_source</code>, <code>utm_medium</code> và <code>utm_campaign</code>. Nếu thiếu, báo cáo có thể hiển thị giá trị (not set).</p>
+<h2>Ví dụ</h2>
+<p><code>https://example.com/?utm_source=facebook&amp;utm_medium=paid_social&amp;utm_campaign=sale_12_12</code></p>
+<p>Tham số được nối bằng dấu <code>?</code> sau URL, mỗi cặp dạng tên=giá trị và ngăn cách nhau bằng <code>&amp;</code>. Nếu URL có phần <code>#</code>, tham số nên đặt trước <code>#</code>. <a href="../cong-cu/utm-builder.html">UTM Builder</a> của MKT Lab xử lý việc này tự động.</p>
+<h2>Quy tắc đặt tên</h2>
+<ul><li><strong>Nhất quán và phân biệt hoa thường.</strong> Theo Google Analytics, giá trị phân biệt chữ hoa chữ thường, nên “SpringSale” và “Spring_Sale” bị tính là hai chiến dịch. Hãy dùng chữ thường, không dấu, nối bằng “_”.</li><li><strong>Một medium cho mỗi kênh.</strong> Google gợi ý dùng một giá trị duy nhất cho mỗi kênh, như paid_social hoặc organic_search.</li><li><strong>Một nguồn cho mỗi nền tảng.</strong> Ví dụ facebook, instagram, tiktok.</li><li><strong>Lập bảng quy ước</strong> chung cho cả nhóm để tránh mỗi người đặt một kiểu.</li></ul>
+<h2>Lỗi thường gặp</h2>
+<p>Đặt tên ngẫu hứng, mỗi người một kiểu viết hoa, dùng khoảng trắng và dấu tiếng Việt, hoặc quên tham số bắt buộc. Những lỗi này khiến một chiến dịch bị tách thành nhiều dòng trong báo cáo.</p><h2>Nguồn tham khảo</h2><ul><li><a href="https://support.google.com/analytics/answer/10917952" rel="noopener noreferrer">Google Analytics Help – URL builders: Collect campaign data with custom URLs</a></li></ul><p class="mut">Công thức cơ bản là các định nghĩa phổ biến trong ngành; mỗi nền tảng quảng cáo có thể tính hơi khác nhau, hãy đối chiếu với định nghĩa trong báo cáo của nền tảng bạn dùng.</p><p><a href="../cong-cu/utm-builder.html">Dùng công cụ: UTM Builder →</a></p><p><a href="../kien-thuc.html">← Tất cả bài viết</a></p></article>
+</main>
+<footer><div class="w">MKT Lab dành cho sinh viên và người làm marketing. Số liệu bạn nhập chỉ được xử lý trên máy của bạn. Nội dung mang tính tham khảo, hãy đối chiếu với dữ liệu thực tế của chiến dịch. · <a href="../quyen-rieng.html">Quyền riêng tư</a></div></footer>
+<script src="../assets/app.js" defer></script>
+</body>
+</html>
